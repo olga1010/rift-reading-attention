@@ -1,0 +1,34 @@
+# Copy to config.yaml and set paths.raw to the folder with the epoch files
+# (*_WrdOn.mat and *_BL.mat from figshare, doi:10.6084/m9.figshare.21206990.v4).
+paths:
+  raw: data/epochs
+  derivatives: derivatives
+
+data:
+  wordon_suffix: _WrdOn.mat
+  baseline_suffix: _BL.mat
+  photodiode: MISC004        # MISC005 duplicates it (coherence = 1.0)
+  sfreq: 1000
+
+tagging:
+  freq: 60
+  band: [55, 65]             # as in Pan et al.
+
+trials:
+  fix_dur_min_ms: 80
+  fix_dur_max_ms: 1000
+  first_pass_only: true
+
+trialinfo_columns: [sentence_id, word_loc, loc2targ, sacc_dur, fix_on_MEG,
+                    fix_dur, NextOrder, FirstPassFix, PreviousOrder,
+                    SentenceCondition, PupilSize]
+
+# Optional overrides of each script's defaults, e.g.:
+# replication:
+#   n_perm: 5000
+# saccade_locking:
+#   n_bins: 2
+#   skip_after_fixation: 0.10
+# alignment_checks:
+#   main_skip: 0.12
+#   n_shuffle: 200

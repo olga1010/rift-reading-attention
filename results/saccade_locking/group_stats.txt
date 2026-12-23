@@ -1,0 +1,6 @@
+Subjects: 30 of 34
+Alignment test uses samples from 100 ms after fixation onset to the next saccade; 2 fixation-duration bins
+Alignment index (>0: locked to the saccade, <0: locked to fixation onset): mean -0.90, 9 of 30 subjects > 0
+  one-sample t(29) = -2.39, p = 0.0235; Wilcoxon p = 0.0234
+Descriptive half-max onset per bin (fixation-locked): 156 ms, 188 ms  | bin mean fixation: 171 ms, 246 ms
+Before the saccade, target ahead vs behind: 0.0426 vs 0.0165, paired t(29) = 4.14, p = 0.0003

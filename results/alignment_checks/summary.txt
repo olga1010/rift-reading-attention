@@ -1,0 +1,24 @@
+Subjects with tagging sensors: 30
+
+1) Clock test, main setting (skip 120 ms, 10 ms bins). dR2 > 0: saccade clock predicts better.
+   all subjects: mean -0.0069, 13 of 30 > 0, t(29) = -1.10, p = 0.2812 (Wilcoxon p = 0.4161)
+   without subjects tagged on <= 2 sensors: mean -0.0112, 10 of 27 > 0, t(26) = -1.81, p = 0.0816 (Wilcoxon p = 0.1349)
+
+   Across start points (all subjects). A presaccadic effect stays positive or grows
+   with a later start; the tail of the landing response gives negatives that shrink:
+   skip  80 ms, 10 ms bins: mean -0.0108, 9 of 30 > 0, t(29) = -2.31, p = 0.0284 (Wilcoxon p = 0.0208)
+   skip  80 ms, 20 ms bins: mean -0.0148, 8 of 30 > 0, t(29) = -3.05, p = 0.0048 (Wilcoxon p = 0.0050)
+   skip 100 ms, 10 ms bins: mean -0.0097, 10 of 30 > 0, t(29) = -1.87, p = 0.0722 (Wilcoxon p = 0.0549)
+   skip 100 ms, 20 ms bins: mean -0.0159, 7 of 30 > 0, t(29) = -2.78, p = 0.0095 (Wilcoxon p = 0.0076)
+   skip 120 ms, 10 ms bins: mean -0.0069, 13 of 30 > 0, t(29) = -1.10, p = 0.2812 (Wilcoxon p = 0.4161)
+   skip 120 ms, 20 ms bins: mean -0.0146, 9 of 30 > 0, t(29) = -2.00, p = 0.0545 (Wilcoxon p = 0.0523)
+   skip 140 ms, 10 ms bins: mean -0.0032, 16 of 30 > 0, t(29) = -0.41, p = 0.6867 (Wilcoxon p = 0.8712)
+   skip 140 ms, 20 ms bins: mean -0.0094, 13 of 30 > 0, t(29) = -0.99, p = 0.3300 (Wilcoxon p = 0.5561)
+
+2) Script 02 alignment index (skip 100 ms, 2 bins) vs each subject's shuffle null (200 shuffles)
+   all subjects: observed mean -1.03, 9 of 30 > 0, t(29) = -2.54, p = 0.0167 (Wilcoxon p = 0.0120)
+                 observed minus null mean mean -0.83, 10 of 30 > 0, t(29) = -2.03, p = 0.0513 (Wilcoxon p = 0.0234)
+                 subjects above their null 95th / below 5th percentile: 2 / 6
+   without subjects tagged on <= 2 sensors: observed mean -1.39, 6 of 27 > 0, t(26) = -3.69, p = 0.0010 (Wilcoxon p = 0.0010)
+                                            observed minus null mean mean -1.20, 7 of 27 > 0, t(26) = -3.21, p = 0.0035 (Wilcoxon p = 0.0020)
+                                            subjects above their null 95th / below 5th percentile: 1 / 6

@@ -1,0 +1,7 @@
+Subjects with tagging sensors: 29 of 34 (Pan et al.: 29 of 34)
+Sensors per subject (where any): 7.7 +/- 4.2 (Pan et al.: 7.9 +/- 4.5)
+Subjects in the condition test: 29
+Incongruent: 0.0357  Congruent: 0.0423
+Difference: -0.0065, Cohen's dz -0.54
+Paired t(28) = -2.91, p = 0.0070
+Expected (Pan et al.): incongruent < congruent
